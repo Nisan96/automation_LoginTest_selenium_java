@@ -1,0 +1,5 @@
+com\mycompany\app\pages\LoginPage.class
+com\mycompany\app\pages\Home_Loggedin_Page.class
+com\mycompany\app\base\BaseTest.class
+com\mycompany\app\tests\LoginTest.class
+com\mycompany\app\pages\HomePage.class
